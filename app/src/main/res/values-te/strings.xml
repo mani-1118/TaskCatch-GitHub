@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">ప్రతి పనిని సులభంగా సంగ్రహించండి</string>
+    <string name="login_intro">మీ పనులు, రిమైండర్‌లు మరియు అసిస్టెంట్‌ని యాక్సెస్ చేయడానికి సైన్ ఇన్ చేయండి.</string>
+    <string name="email">ఈమెయిల్ చిరునామా</string>
+    <string name="password">పాస్‌వర్డ్</string>
+    <string name="current_password">ప్రస్తుత పాస్‌వర్డ్</string>
+    <string name="new_password">కొత్త పాస్‌వర్డ్</string>
+    <string name="confirm_password">పాస్‌వర్డ్‌ని నిర్ధారించండి</string>
+    <string name="full_name">పూర్తి పేరు</string>
+    <string name="bio_optional">రోల్ లేదా నోట్ (ఐచ్ఛికం)</string>
+    <string name="log_in">లాగిన్ అవ్వండి</string>
+    <string name="create_account">ఖాతాను సృష్టించండి</string>
+    <string name="forgot_password">పాస్‌వర్డ్ మర్చిపోయారా?</string>
+    <string name="reset_password">పాస్‌వర్డ్ రీసెట్ చేయండి</string>
+    <string name="settings">అమరికలు</string>
+    <string name="profile">ప్రొఫైల్</string>
+    <string name="section_today">ఈరోజు</string>
+    <string name="section_upcoming">రాబోయేవి</string>
+    <string name="section_overdue">గడువు ముగిసినవి</string>
+    <string name="section_needs_review">సమీక్ష అవసరం</string>
+    <string name="section_captured">సంగ్రహించబడినవి</string>
+    <string name="section_followups">ఫాలో-అప్‌లు</string>
+    <string name="section_forgotten">మరచిపోయిన పనులు</string>
+    <string name="section_completed">పూర్తయినవి</string>
+    <string name="save">మార్పులను సేవ్ చేయండి</string>
+    <string name="approve">ఆమోదించు</string>
+    <string name="reject">తిరస్కరించు</string>
+    <string name="complete_action">పూర్తయింది</string>
+    <string name="reschedule_action">రీషెడ్యూల్ చేయండి</string>
+    <string name="snooze_action">స్నూజ్ చేయండి</string>
+    <string name="dismiss_action">తీసివేయి</string>
+    <string name="chatbot_title">TaskCatch అసిస్టెంట్</string>
+    <string name="chatbot_subtitle">మీ పనులతో కనెక్ట్ చేయబడిన ప్రైవేట్, ఆఫ్‌లైన్ అసిస్టెంట్</string>
+    <string name="chatbot_hint">పనుల గురించి అడగండి లేదా సందేశాన్ని టైప్ చేయండి...</string>
+    <string name="chatbot_send">పంపు</string>
+</resources>

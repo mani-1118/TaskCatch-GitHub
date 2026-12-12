@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginBottom="6dp">
+
+        <TextView
+            android:id="@+id/priority_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="8dp"
+            android:paddingTop="3dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="3dp"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/recurrence_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_secondary"
+            android:paddingLeft="8dp"
+            android:paddingTop="3dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="3dp"
+            android:textColor="@color/primary"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/status_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_warning"
+            android:paddingLeft="8dp"
+            android:paddingTop="3dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="3dp"
+            android:textColor="@color/warning_text"
+            android:textSize="11sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/on_surface"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/meta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/muted"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/note_line"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/primary"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <!-- Pending approval actions (with time suggestions if vague) -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:scrollbars="none">
+        <LinearLayout
+            android:id="@+id/quick_time_row"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone" />
+    </HorizontalScrollView>
+
+    <LinearLayout
+        android:id="@+id/actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+        <Button
+            android:id="@+id/approve"
+            style="@style/Primary"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:focusable="false"
+            android:minHeight="40dp"
+            android:text="@string/approve"
+            android:textSize="13sp" />
+        <Button
+            android:id="@+id/reject"
+            style="@style/Secondary"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="0dp"
+            android:layout_weight="1"
+            android:focusable="false"
+            android:minHeight="40dp"
+            android:text="@string/reject"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Forgotten Task actions: Complete, Reschedule, Snooze, Dismiss -->
+    <LinearLayout
+        android:id="@+id/forgotten_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+        <Button
+            android:id="@+id/fg_complete"
+            style="@style/Primary"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:focusable="false"
+            android:minHeight="36dp"
+            android:paddingLeft="4dp"
+            android:paddingRight="4dp"
+            android:text="@string/complete_action"
+            android:textSize="11sp" />
+        <Button
+            android:id="@+id/fg_reschedule"
+            style="@style/Secondary"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:focusable="false"
+            android:minHeight="36dp"
+            android:paddingLeft="4dp"
+            android:paddingRight="4dp"
+            android:text="@string/reschedule_action"
+            android:textSize="11sp" />
+        <Button
+            android:id="@+id/fg_snooze"
+            style="@style/Secondary"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:focusable="false"
+            android:minHeight="36dp"
+            android:paddingLeft="4dp"
+            android:paddingRight="4dp"
+            android:text="@string/snooze_action"
+            android:textSize="11sp" />
+        <Button
+            android:id="@+id/fg_dismiss"
+            style="@style/Secondary"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="0dp"
+            android:layout_weight="1"
+            android:focusable="false"
+            android:minHeight="36dp"
+            android:paddingLeft="4dp"
+            android:paddingRight="4dp"
+            android:text="@string/dismiss_action"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>

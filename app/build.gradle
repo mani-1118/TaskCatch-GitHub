@@ -1,0 +1,31 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.taskcatch'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.taskcatch'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    packaging {
+        resources.excludes += ['META-INF/LICENSE*', 'META-INF/NOTICE*', 'META-INF/DEPENDENCIES']
+    }
+}
+
+dependencies {
+    // Last OpenNLP line built for Java 8, which Android supports.
+    implementation 'org.apache.opennlp:opennlp-tools:1.9.4'
+    testImplementation 'junit:junit:4.13.2'
+}

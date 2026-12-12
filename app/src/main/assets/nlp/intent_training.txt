@@ -1,0 +1,192 @@
+# label|example     labels: task, meeting, followup, none
+# Add lines here to teach the classifier. Approvals and rejections inside the app also teach it.
+task|Please send the project report by Friday
+task|Submit your assignment before 5 pm tomorrow
+task|Can you share the slides with me tonight
+task|Don't forget to pay the electricity bill
+task|You need to finish the module by next week
+task|Kindly fill the registration form before the deadline
+task|Remember to bring your ID card
+task|I will upload the files this evening
+task|Buy milk and bread on the way home
+task|The fee must be paid by 15 January
+task|Could you review my pull request today
+task|Make sure the code is deployed before Monday
+task|Return the library books this week
+task|Reminder: renew your vehicle insurance
+task|Assignment 3 is due on Thursday
+task|Last date to apply for the scholarship is 20th December
+task|Get the documents printed before class
+task|Mom said pick up the parcel from the courier office
+task|We have to prepare the budget sheet
+task|Book the train tickets soon
+task|Hey bro transfer the money when you can
+task|Update the attendance register and mail it to the HOD
+task|Lab record submission closes tomorrow
+task|The client wants the revised quote by EOD
+task|I'll send you the notes after lunch
+task|Take your medicine after dinner
+task|All students should register for the workshop
+task|Your presentation is scheduled for next Tuesday, keep it ready
+task|Need the signed copy from you urgently
+task|Water the plants while I am away
+task|It would be great if you could proofread this before noon
+task|Recharge my phone today please
+task|Exam hall ticket needs to be downloaded before the exam
+task|Whoever is on duty has to lock the lab
+meeting|Team meeting tomorrow at 10 am
+meeting|Let's meet at the library at 4
+meeting|Can we have a call on Monday afternoon
+meeting|You are invited to the review meeting on 12th January
+meeting|Join the Zoom session at 6:30 pm
+meeting|Interview scheduled for Wednesday 11:00
+meeting|Shall we catch up over coffee this weekend
+meeting|The class has been rescheduled to Friday 2 pm
+meeting|Doctor appointment at 5 pm
+meeting|Parents meeting in school on Saturday morning
+meeting|Are you free for a quick discussion at 3
+meeting|Standup moved to 9:15 from today
+meeting|We'll connect on Google Meet tonight
+meeting|Seminar in the auditorium at 11 tomorrow, attendance compulsory
+meeting|Dinner at our place on Sunday, do come
+meeting|Project viva will be held on the 18th
+meeting|Kindly attend the orientation program
+meeting|Let us sync up before the demo
+meeting|I want to discuss the design with you tomorrow
+meeting|Placement drive briefing in room 204 at noon
+meeting|Visit the dentist next Thursday
+meeting|Movie at 7 tonight, be there
+followup|Just following up on my previous email
+followup|Any update on the report
+followup|Have you sent the invoice yet
+followup|Waiting for your reply on the proposal
+followup|Please revert at the earliest
+followup|Did you get a chance to look at the draft
+followup|Gentle reminder regarding the pending payment
+followup|Can you confirm your availability
+followup|Let me know by tomorrow if you are coming
+followup|What is the status of the bug fix
+followup|Still waiting for the documents from your side
+followup|Ping me once you have checked
+followup|Call me back when you are free
+followup|Respond to the HR mail today
+followup|Are you done with the changes I asked for
+followup|Following up, could you share the figures
+followup|Kindly acknowledge receipt of this mail
+followup|Tell me your decision before the weekend
+none|Good morning, have a nice day
+none|Happy birthday! Many many happy returns
+none|Haha that was so funny
+none|I reached home safely
+none|The match yesterday was amazing
+none|Thank you so much for your help
+none|Ok
+none|Sure, sounds good
+none|What a beautiful picture
+none|I had a great time at the party last night
+none|It is raining heavily here today
+none|Congratulations on your new job
+none|Your order has been shipped and will arrive soon
+none|Flat 50 percent off on all shoes this weekend only
+none|Your OTP is 482910, do not share it
+none|Rs 500 debited from your account
+none|Watch the new trailer now
+none|Someone liked your photo
+none|You have 3 new followers
+none|Miss you all
+none|How are you doing
+none|I am fine, what about you
+none|Lol see this meme
+none|Nice work everyone, proud of you
+none|The weather tomorrow will be sunny with a high of 30 degrees
+none|India won by six wickets
+none|Mega sale starts Friday, hurry up
+none|I submitted it yesterday
+none|We met last Monday and it went well
+none|The meeting was really boring
+none|Download complete
+none|Battery fully charged
+none|Forwarded as received: drinking warm water is healthy
+none|Good night, sweet dreams
+none|My flight landed
+none|She is at the office right now
+none|That price is too high for me
+none|Check out our latest collection
+none|Enjoy your holiday
+none|No problem at all
+none|I think the second season was better
+none|Stock markets closed higher today
+none|Photo
+none|This message was deleted
+none|Yes I know that place
+none|He sent me a funny video
+none|Earn rewards by inviting your friends
+none|Your package was delivered at 2 pm
+task|Electricity bill has to be cleared by Friday or else
+task|Grandpa wants you to collect his glasses tomorrow
+task|The forms should reach the office before 5
+task|Can somebody clean the fridge on Saturday
+task|Teacher asked us to bring chart paper on Monday
+task|Sweep the room before the guests arrive tonight
+task|Get your aadhaar updated next week
+task|Members are requested to pay dues by the 10th
+followup|I have not heard back from you about the estimate
+followup|We are yet to receive your confirmation
+followup|You still haven't replied to my question
+none|Stuck in a queue for an hour
+none|Happy new year to you and your family
+none|Wishing you a very happy Diwali
+none|Priya joined the group
+none|Admin changed the group description
+none|Gold prices fell 200 rupees today
+none|The index rose sharply this morning
+none|Results of the election were declared yesterday
+none|The function was organised last month
+none|I completed the course last night
+none|She cooked a wonderful meal
+none|That song is stuck in my head
+none|Great to hear from you
+none|Noted, thank you
+none|Cool, see you
+none|Received it, thanks a lot
+none|He plays the guitar really well
+none|This phone has an excellent camera
+none|We enjoyed the trip to Goa
+none|Summer is too hot in this city
+none|Huge clearance sale on furniture today
+none|Get exciting deals this festive season
+none|The train was late again
+none|My sister loves chocolate ice cream
+none|Today was a long and tiring day
+
+task|Kal shaam ko report bhej dena
+task|Bhai kal subah electricity bill bharna hai
+task|Kripya aaj hi assignment submit karo
+task|कल सुबह 10 बजे तक डॉक्यूमेंट भेज दो
+task|రేపు సాయంత్రం లోపు ఫీజు కట్టాలి
+task|దయచేసి ఫైల్ పంపించండి రేపు
+task|Repu morning assignment submit cheyali
+task|Naalai kaalai report anuppunga
+task|நாளை காலை ஆவணங்களை அனுப்புங்கள்
+task|Naale beligge bill kattabeku
+task|ನಾಳೆ ಬೆಳಿಗ್ಗೆ ವರದಿ ಕಳುಹಿಸಿ
+task|Naale raavile file ayakkuka
+task|നാളെ രാവിലെ ഫീസ് അടയ്ക്കണം
+task|Kalke sokale report pathao
+task|কালকে সকালে ফর্মটা জমা দাও
+task|Udya sakaali kagadpatra pathva
+task|उद्या सकाळी अहवाल पाठवा
+meeting|Kal shaam ko milte hain
+meeting|Repu evening library lo kaluddam
+meeting|Naalai maalai call pannuvom
+meeting|Aaj raat 8 baje zoom call hai
+followup|Report bheja kya abhi tak
+followup|Doc pampinchava inka raledu
+followup|Update sollunga please
+none|Aaj mausam bahut accha hai
+none|Kal match jeet gaye
+none|Eroju movie chala bagundi
+none|Naalai holiday irukku
+none|Aajke brishti porchhe
+none|Rs 1200 debited from your account via UPI
+none|Your OTP is 448811 valid for 5 minutes

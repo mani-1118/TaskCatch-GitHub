@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:orientation="vertical"
+            android:padding="20dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings"
+                android:textColor="@color/on_primary"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/account"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="#E0E7FF"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page">
+
+            <!-- Notification Sounds & Preferences -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+                <TextView
+                    style="@style/SubHeading"
+                    android:layout_marginTop="0dp"
+                    android:text="Notification Sounds" />
+
+                <TextView style="@style/Label" android:text="@string/approval_sound_label" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <Spinner
+                        android:id="@+id/approval_sound"
+                        style="@style/Field"
+                        android:layout_width="0dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1" />
+                    <Button
+                        android:id="@+id/preview_approval_sound"
+                        style="@style/Secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="0dp"
+                        android:minHeight="44dp"
+                        android:text="@string/preview_sound" />
+                </LinearLayout>
+                <CheckBox
+                    android:id="@+id/mute_approval"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mute_approval"
+                    android:textSize="13sp" />
+
+                <TextView style="@style/Label" android:text="@string/reminder_sound_label" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <Spinner
+                        android:id="@+id/reminder_sound"
+                        style="@style/Field"
+                        android:layout_width="0dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1" />
+                    <Button
+                        android:id="@+id/preview_reminder_sound"
+                        style="@style/Secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="0dp"
+                        android:minHeight="44dp"
+                        android:text="@string/preview_sound" />
+                </LinearLayout>
+                <CheckBox
+                    android:id="@+id/mute_reminder"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mute_reminder"
+                    android:textSize="13sp" />
+                <CheckBox
+                    android:id="@+id/enable_vibration"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/enable_vibration"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Scheduling & Calendar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+                <TextView
+                    style="@style/SubHeading"
+                    android:layout_marginTop="0dp"
+                    android:text="Scheduling &amp; Calendar" />
+                <TextView style="@style/Label" android:text="@string/default_reminder" />
+                <Spinner android:id="@+id/lead" style="@style/Field" />
+
+                <TextView style="@style/Label" android:text="@string/week_end_label" />
+                <Spinner android:id="@+id/week_end" style="@style/Field" />
+
+                <TextView style="@style/Label" android:text="@string/calendar_sync" />
+                <Spinner android:id="@+id/calendar" style="@style/Field" />
+                <Button
+                    android:id="@+id/calendar_permission"
+                    style="@style/Secondary"
+                    android:text="@string/allow_calendar" />
+            </LinearLayout>
+
+            <!-- System Permissions -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+                <TextView
+                    style="@style/SubHeading"
+                    android:layout_marginTop="0dp"
+                    android:text="Permissions &amp; Access" />
+                <TextView android:id="@+id/access_status" style="@style/Label" />
+                <Button
+                    android:id="@+id/access"
+                    style="@style/Secondary"
+                    android:text="@string/open_notification_access" />
+                <TextView style="@style/Label" android:text="@string/restricted_help" />
+                <TextView android:id="@+id/notify_status" style="@style/Label" />
+                <Button
+                    android:id="@+id/notify"
+                    style="@style/Secondary"
+                    android:text="@string/allow_reminders" />
+                <TextView android:id="@+id/exact_status" style="@style/Label" />
+                <Button
+                    android:id="@+id/exact"
+                    style="@style/Secondary"
+                    android:text="@string/allow_exact" />
+            </LinearLayout>
+
+            <!-- App Language -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+                <TextView
+                    style="@style/SubHeading"
+                    android:layout_marginTop="0dp"
+                    android:text="App Language" />
+                <TextView style="@style/Label" android:text="Select interface language" />
+                <Spinner
+                    android:id="@+id/app_language_spinner"
+                    style="@style/Field" />
+            </LinearLayout>
+
+            <!-- Legal & Account -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+                <TextView
+                    style="@style/SubHeading"
+                    android:layout_marginTop="0dp"
+                    android:text="Legal &amp; Account" />
+                <Button
+                    android:id="@+id/terms_btn"
+                    style="@style/Secondary"
+                    android:text="@string/view_terms" />
+                <Button
+                    android:id="@+id/privacy_btn"
+                    style="@style/Secondary"
+                    android:text="@string/view_privacy" />
+                <Button
+                    android:id="@+id/profile_btn"
+                    style="@style/Secondary"
+                    android:text="@string/profile" />
+                <Button
+                    android:id="@+id/logout"
+                    style="@style/Primary"
+                    android:text="@string/log_out" />
+                <Button
+                    android:id="@+id/delete_account"
+                    style="@style/DangerButton"
+                    android:text="@string/delete_account" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+# name|keywords   Seeded for each new account; users can add, edit and delete them in the app.
+# The first line is the fallback category when nothing matches.
+General|
+Work|report,client,manager,project,deploy,release,office,invoice,proposal,pull request,sprint,hr
+Study|assignment,exam,lecture,lab,class,professor,semester,viva,syllabus,homework,college,submission,workshop
+Meeting|meeting,meet,call,zoom,interview,appointment,discussion,sync,standup,seminar,briefing
+Finance|bill,pay,payment,fee,fees,rent,emi,insurance,bank,tax,recharge,money
+Health|doctor,medicine,tablet,hospital,clinic,dentist,gym,checkup,blood test
+Shopping|buy,order,purchase,groceries,shopping,store,milk
+Personal|birthday,mom,dad,family,home,parcel,party,dinner

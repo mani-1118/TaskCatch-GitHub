@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">ഓരോ ചുമതലയും എളുപ്പത്തിൽ പിടിച്ചെടുക്കുക</string>
+    <string name="login_intro">നിങ്ങളുടെ ജോലികളും ഓർമ്മപ്പെടുത്തലുകളും ആക്സസ് ചെയ്യാൻ സൈൻ ഇൻ ചെയ്യുക.</string>
+    <string name="email">ഇമെയിൽ വിലാസം</string>
+    <string name="password">പാസ്‌വേർഡ്</string>
+    <string name="current_password">നിലവിലെ പാസ്‌വേർഡ്</string>
+    <string name="new_password">പുതിയ പാസ്‌വേർഡ്</string>
+    <string name="confirm_password">പാസ്‌വേർഡ് സ്ഥിരീകരിക്കുക</string>
+    <string name="full_name">പൂർണ്ണമായ പേര്</string>
+    <string name="bio_optional">കുറിപ്പ് (ഓപ്ഷണൽ)</string>
+    <string name="log_in">ലോഗിൻ ചെയ്യുക</string>
+    <string name="create_account">അക്കൗണ്ട് സൃഷ്ടിക്കുക</string>
+    <string name="forgot_password">പാസ്‌വേർഡ് മറന്നുപോയോ?</string>
+    <string name="reset_password">പാസ്‌വേർഡ് പുനഃക്രമീകരിക്കുക</string>
+    <string name="settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="profile">പ്രൊഫൈൽ</string>
+    <string name="section_today">ഇന്ന്</string>
+    <string name="section_upcoming">വരാനിരിക്കുന്നവ</string>
+    <string name="section_overdue">വൈകിയവ</string>
+    <string name="section_needs_review">പരിശോധന ആവശ്യമാണ്</string>
+    <string name="section_captured">പകർത്തിയത്</string>
+    <string name="section_followups">ഫോളോ-അപ്പുകൾ</string>
+    <string name="section_forgotten">മറന്നവ</string>
+    <string name="section_completed">പൂർത്തിയായി</string>
+    <string name="save">സേവ് ചെയ്യുക</string>
+    <string name="approve">അംഗീകരിക്കുക</string>
+    <string name="reject">നിരസിക്കുക</string>
+    <string name="complete_action">പൂർത്തിയായി</string>
+    <string name="reschedule_action">പുനഃക്രമീകരിക്കുക</string>
+    <string name="snooze_action">സ്നൂസ്</string>
+    <string name="dismiss_action">ഒഴിവാക്കുക</string>
+    <string name="chatbot_title">TaskCatch അസിസ്റ്റന്റ്</string>
+    <string name="chatbot_subtitle">നിങ്ങളുടെ ജോലികളുമായി ബന്ധിപ്പിച്ചിരിക്കുന്ന സഹായി</string>
+    <string name="chatbot_hint">ടാസ്കുകളെക്കുറിച്ച് ചോദിക്കുക അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യുക...</string>
+    <string name="chatbot_send">അയയ്ക്കുക</string>
+</resources>

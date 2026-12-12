@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:orientation="vertical"
+            android:padding="20dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/task"
+                android:textColor="@color/on_primary"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/language_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="#E0E7FF"
+                android:textSize="12sp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/page">
+
+            <!-- Vague Time Confirmation Banner & Chips -->
+            <LinearLayout
+                android:id="@+id/vague_panel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_warning"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <TextView
+                    android:id="@+id/vague_banner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/time_unconfirmed_banner"
+                    android:textColor="@color/warning_text"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/suggested_times_label"
+                    android:textColor="@color/warning_text"
+                    android:textSize="12sp" />
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:scrollbars="none">
+                    <LinearLayout
+                        android:id="@+id/suggested_times_row"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal" />
+                </HorizontalScrollView>
+            </LinearLayout>
+
+            <!-- Schedule Collision Warning Card -->
+            <LinearLayout
+                android:id="@+id/collision_panel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_danger"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/collision_warning_title"
+                    android:textColor="@color/danger_text"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/collision_details"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/danger_text"
+                    android:textSize="13sp" />
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:scrollbars="none">
+                    <LinearLayout
+                        android:id="@+id/collision_slots_row"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal" />
+                </HorizontalScrollView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Label"
+                    android:layout_marginTop="0dp"
+                    android:text="@string/title" />
+                <EditText
+                    android:id="@+id/title"
+                    style="@style/Field"
+                    android:hint="@string/title"
+                    android:inputType="textCapSentences|textMultiLine" />
+
+                <TextView
+                    android:id="@+id/message_label"
+                    style="@style/Label"
+                    android:text="@string/original_message" />
+                <EditText
+                    android:id="@+id/message"
+                    style="@style/Field"
+                    android:hint="@string/original_message"
+                    android:inputType="textCapSentences|textMultiLine" />
+                <TextView
+                    style="@style/Label"
+                    android:text="@string/description" />
+                <EditText
+                    android:id="@+id/details"
+                    style="@style/Field"
+                    android:hint="@string/description"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:minLines="2" />
+                <TextView
+                    android:id="@+id/interpreted_note"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/primary"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+
+                <TextView style="@style/Label" android:text="@string/category" />
+                <Spinner android:id="@+id/category" style="@style/Field" />
+
+                <TextView style="@style/Label" android:text="@string/priority" />
+                <Spinner android:id="@+id/priority" style="@style/Field" />
+                <TextView
+                    android:id="@+id/priority_reason"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/muted"
+                    android:textSize="12sp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <CheckBox
+                        android:id="@+id/priority_manual"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/priority_manual_toggle"
+                        android:textSize="13sp" />
+                    <Button
+                        android:id="@+id/priority_reset"
+                        style="@style/Secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:layout_marginTop="0dp"
+                        android:minHeight="34dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:text="@string/priority_reset_auto"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <TextView style="@style/Label" android:text="@string/due" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <Button
+                        android:id="@+id/date"
+                        style="@style/Secondary"
+                        android:layout_width="0dp"
+                        android:layout_marginTop="0dp"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:text="@string/pick_date" />
+                    <Button
+                        android:id="@+id/time"
+                        style="@style/Secondary"
+                        android:layout_width="0dp"
+                        android:layout_marginTop="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/pick_time" />
+                </LinearLayout>
+                <Button
+                    android:id="@+id/clear_date"
+                    style="@style/Secondary"
+                    android:text="@string/clear_date" />
+
+                <TextView style="@style/Label" android:text="@string/reminder" />
+                <Spinner android:id="@+id/lead" style="@style/Field" />
+
+                <TextView style="@style/Label" android:text="@string/advance_reminders" />
+                <CheckBox
+                    android:id="@+id/adv_on_day"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/advance_on_day"
+                    android:textSize="13sp" />
+                <CheckBox
+                    android:id="@+id/adv_1_day"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/advance_1_day"
+                    android:textSize="13sp" />
+                <CheckBox
+                    android:id="@+id/adv_2_days"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/advance_2_days"
+                    android:textSize="13sp" />
+                <CheckBox
+                    android:id="@+id/adv_3_days"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/advance_3_days"
+                    android:textSize="13sp" />
+                <CheckBox
+                    android:id="@+id/adv_daily_until"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/advance_daily_until"
+                    android:textSize="13sp" />
+                <EditText
+                    android:id="@+id/adv_custom_minutes"
+                    style="@style/Field"
+                    android:layout_marginTop="4dp"
+                    android:hint="@string/advance_custom"
+                    android:inputType="number" />
+
+                <TextView style="@style/Label" android:text="@string/recurrence" />
+                <Spinner android:id="@+id/recurrence_rule" style="@style/Field" />
+                <EditText
+                    android:id="@+id/recurrence_interval"
+                    style="@style/Field"
+                    android:layout_marginTop="6dp"
+                    android:hint="@string/recurrence_interval_hint"
+                    android:inputType="number"
+                    android:visibility="gone" />
+                <HorizontalScrollView
+                    android:id="@+id/recurrence_days_scroll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:scrollbars="none"
+                    android:visibility="gone">
+                    <LinearLayout
+                        android:id="@+id/recurrence_days_row"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal" />
+                </HorizontalScrollView>
+                <LinearLayout
+                    android:id="@+id/recurrence_controls"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+                    <CheckBox
+                        android:id="@+id/recurrence_paused"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/recurrence_pause"
+                        android:textSize="13sp" />
+                    <Button
+                        android:id="@+id/recurrence_stop"
+                        style="@style/Secondary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:layout_marginTop="0dp"
+                        android:minHeight="36dp"
+                        android:text="@string/recurrence_stop"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/save"
+                style="@style/Primary"
+                android:text="@string/save" />
+            <Button
+                android:id="@+id/complete"
+                style="@style/Secondary"
+                android:text="@string/mark_done" />
+            <Button
+                android:id="@+id/to_calendar"
+                style="@style/Secondary"
+                android:text="@string/add_to_calendar" />
+            <Button
+                android:id="@+id/reject"
+                style="@style/Secondary"
+                android:text="@string/reject" />
+            <Button
+                android:id="@+id/delete"
+                style="@style/DangerButton"
+                android:text="@string/delete" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

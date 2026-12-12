@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">প্রতিটি কাজ সহজে ধরুন</string>
+    <string name="login_intro">আপনার কাজ এবং রিমাইন্ডার অ্যাক্সেস করতে সাইন ইন করুন।</string>
+    <string name="email">ইমেল ঠিকানা</string>
+    <string name="password">পাসওয়ার্ড</string>
+    <string name="current_password">বর্তমান পাসওয়ার্ড</string>
+    <string name="new_password">নতুন পাসওয়ার্ড</string>
+    <string name="confirm_password">পাসওয়ার্ড নিশ্চিত করুন</string>
+    <string name="full_name">পুরো নাম</string>
+    <string name="bio_optional">ভূমিকা বা নোট (ঐচ্ছিক)</string>
+    <string name="log_in">লগ ইন করুন</string>
+    <string name="create_account">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="forgot_password">পাসওয়ার্ড ভুলে গেছেন?</string>
+    <string name="reset_password">পাসওয়ার্ড পুনরায় সেট করুন</string>
+    <string name="settings">সেটিংস</string>
+    <string name="profile">প্রোফাইল</string>
+    <string name="section_today">আজ</string>
+    <string name="section_upcoming">আসন্ন</string>
+    <string name="section_overdue">বকেয়া</string>
+    <string name="section_needs_review">পর্যালোচনা প্রয়োজন</string>
+    <string name="section_captured">ক্যাপচার করা হয়েছে</string>
+    <string name="section_followups">ফলো-আপ</string>
+    <string name="section_forgotten">বিস্মৃত কাজ</string>
+    <string name="section_completed">সম্পন্ন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="approve">অনুমোদন করুন</string>
+    <string name="reject">প্রত্যাখান করুন</string>
+    <string name="complete_action">সম্পন্ন</string>
+    <string name="reschedule_action">পুনঃনির্ধারণ করুন</string>
+    <string name="snooze_action">স্নুজ</string>
+    <string name="dismiss_action">বাতিল করুন</string>
+    <string name="chatbot_title">TaskCatch সহকারী</string>
+    <string name="chatbot_subtitle">আপনার কাজের সাথে সংযুক্ত ব্যক্তিগত সহকারী</string>
+    <string name="chatbot_hint">কাজ সম্পর্কে জিজ্ঞাসা করুন বা টাইপ করুন...</string>
+    <string name="chatbot_send">পাঠান</string>
+</resources>

@@ -1,0 +1,29 @@
+# CategoryName|example   (names must match config/categories.txt to take effect)
+Work|send the report to the client
+Work|deploy the build to the server
+Work|prepare the quarterly presentation for the manager
+Work|review the pull request
+Study|submit the assignment to the professor
+Study|revise chapter four for the exam
+Study|upload the lab record
+Study|attend the lecture on operating systems
+Meeting|join the team call
+Meeting|discussion in the conference room
+Meeting|catch up over coffee
+Meeting|schedule an interview
+Personal|pick up the parcel
+Personal|wish grandma on her birthday
+Personal|water the plants
+Personal|dinner at our place
+Finance|pay the electricity bill
+Finance|transfer the money to the account
+Finance|renew the insurance premium
+Finance|submit the income tax return
+Health|take the medicine after food
+Health|doctor appointment for checkup
+Health|go for a blood test
+Health|visit the dentist
+Shopping|buy milk and vegetables
+Shopping|order a new charger online
+Shopping|get groceries from the store
+Shopping|purchase a gift

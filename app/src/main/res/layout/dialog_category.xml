@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/page">
+    <EditText android:id="@+id/name" style="@style/Field" android:hint="@string/category_name" android:inputType="textCapWords" />
+    <EditText android:id="@+id/keywords" style="@style/Field" android:hint="@string/keywords_hint" android:inputType="textMultiLine" />
+</LinearLayout>

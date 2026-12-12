@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">ஒவ்வொரு பணியையும் எளிதாக கைப்பற்றுங்கள்</string>
+    <string name="login_intro">உங்கள் பணிகள், நினைவூட்டல்கள் மற்றும் உதவியாளரை அணுக உள்நுழைக.</string>
+    <string name="email">மின்னஞ்சல் முகவரி</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="current_password">தற்போதைய கடவுச்சொல்</string>
+    <string name="new_password">புதிய கடவுச்சொல்</string>
+    <string name="confirm_password">கடவுச்சொல்லை உறுதிப்படுத்தவும்</string>
+    <string name="full_name">முழு பெயர்</string>
+    <string name="bio_optional">குறிப்பு (விரும்பினால்)</string>
+    <string name="log_in">உள்நுழைக</string>
+    <string name="create_account">கணக்கை உருவாக்கவும்</string>
+    <string name="forgot_password">கடவுச்சொல் மறந்துவிட்டதா?</string>
+    <string name="reset_password">கடவுச்சொல்லை மீட்டமைக்கவும்</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="profile">சுயவிவரம்</string>
+    <string name="section_today">இன்று</string>
+    <string name="section_upcoming">வரவிருக்கும்</string>
+    <string name="section_overdue">காலாவதியானவை</string>
+    <string name="section_needs_review">மதிப்பாய்வு தேவை</string>
+    <string name="section_captured">கைப்பற்றப்பட்டது</string>
+    <string name="section_followups">பின்தொடர்தல்</string>
+    <string name="section_forgotten">மறக்கப்பட்டவை</string>
+    <string name="section_completed">முடிந்தது</string>
+    <string name="save">சேமி</string>
+    <string name="approve">ஒப்புதல்</string>
+    <string name="reject">நிராகரி</string>
+    <string name="complete_action">முடிந்தது</string>
+    <string name="reschedule_action">மறுசீரமை</string>
+    <string name="snooze_action">துயில்மூட்டு</string>
+    <string name="dismiss_action">நிராகரி</string>
+    <string name="chatbot_title">TaskCatch உதவியாளர்</string>
+    <string name="chatbot_subtitle">உங்கள் பணிகளுடன் இணைக்கப்பட்ட தனிப்பட்ட உதவியாளர்</string>
+    <string name="chatbot_hint">பணிகளைப் பற்றி கேட்கவும் அல்லது தட்டச்சு செய்யவும்...</string>
+    <string name="chatbot_send">அனுப்பு</string>
+</resources>

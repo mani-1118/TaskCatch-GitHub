@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">हर प्रतिबद्धता को आसानी से पकड़ें</string>
+    <string name="login_intro">अपने कार्यों, अनुस्मारकों और सहायक तक पहुंचने के लिए साइन इन करें।</string>
+    <string name="email">ईमेल पता</string>
+    <string name="password">पासवर्ड</string>
+    <string name="current_password">वर्तमान पासवर्ड</string>
+    <string name="new_password">नया पासवर्ड</string>
+    <string name="confirm_password">पासवर्ड की पुष्टि करें</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="bio_optional">भूमिका या नोट (वैकल्पिक)</string>
+    <string name="log_in">लॉग इन करें</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="forgot_password">पासवर्ड भूल गए?</string>
+    <string name="reset_password">पासवर्ड रीसेट करें</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="profile">प्रोफाइल</string>
+    <string name="section_today">आज</string>
+    <string name="section_upcoming">आगामी</string>
+    <string name="section_overdue">कायादत्त / अतिदेय</string>
+    <string name="section_needs_review">समीक्षा आवश्यक</string>
+    <string name="section_captured">कैप्चर किया गया</string>
+    <string name="section_followups">फॉलो-अप</string>
+    <string name="section_forgotten">भूले हुए कार्य</string>
+    <string name="section_completed">पूर्ण</string>
+    <string name="save">परिवर्तन सहेजें</string>
+    <string name="approve">स्वीकृत करें</string>
+    <string name="reject">अस्वीकार करें</string>
+    <string name="complete_action">पूर्ण</string>
+    <string name="reschedule_action">पुनर्निर्धारित करें</string>
+    <string name="snooze_action">स्नूज़ करें</string>
+    <string name="dismiss_action">खारिज करें</string>
+    <string name="chatbot_title">TaskCatch सहायक</string>
+    <string name="chatbot_subtitle">आपके कार्यों से जुड़ा निजी, ऑफ़लाइन सहायक</string>
+    <string name="chatbot_hint">कार्यों के बारे में पूछें, संदेश पेस्ट करें, या टाइप करें...</string>
+    <string name="chatbot_send">भेजें</string>
+</resources>

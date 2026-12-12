@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">प्रत्येक कृती सहजपणे कॅप्चर करा</string>
+    <string name="login_intro">तुमच्या टास्क आणि रिमाइंडर्समध्ये प्रवेश करण्यासाठी साइन इन करा.</string>
+    <string name="email">ईमेल पत्ता</string>
+    <string name="password">पासवर्ड</string>
+    <string name="current_password">सध्याचा पासवर्ड</string>
+    <string name="new_password">नवीन पासवर्ड</string>
+    <string name="confirm_password">पासवर्ड पुष्टी करा</string>
+    <string name="full_name">पूर्ण नाव</string>
+    <string name="bio_optional">रोल किंवा टीप (पर्यायी)</string>
+    <string name="log_in">लॉग इन करा</string>
+    <string name="create_account">खाते तयार करा</string>
+    <string name="forgot_password">पासवर्ड विसरलात?</string>
+    <string name="reset_password">पासवर्ड रीसेट करा</string>
+    <string name="settings">सेटिंग्ज</string>
+    <string name="profile">प्रदर्शनी / प्रोफाइल</string>
+    <string name="section_today">आज</string>
+    <string name="section_upcoming">आगामी</string>
+    <string name="section_overdue">मुदत संपलेली</string>
+    <string name="section_needs_review">तपासणी आवश्यक</string>
+    <string name="section_captured">कॅप्चर केलेले</string>
+    <string name="section_followups">फॉलो-अप</string>
+    <string name="section_forgotten">विसरलेले टास्क</string>
+    <string name="section_completed">पूर्ण झाले</string>
+    <string name="save">बदल जतन करा</string>
+    <string name="approve">मान्यता द्या</string>
+    <string name="reject">नाकारा</string>
+    <string name="complete_action">पूर्ण</string>
+    <string name="reschedule_action">पुन्हा वेळ ठरवा</string>
+    <string name="snooze_action">स्नूझ</string>
+    <string name="dismiss_action">काढून टाका</string>
+    <string name="chatbot_title">TaskCatch सहाय्यक</string>
+    <string name="chatbot_subtitle">तुमच्या टास्कशी जोडलेला खाजगी सहाय्यक</string>
+    <string name="chatbot_hint">टास्कबद्दल विचारणा करा किंवा टाईप करा...</string>
+    <string name="chatbot_send">पाठवा</string>
+</resources>

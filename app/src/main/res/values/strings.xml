@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">Catch every commitment, effortlessly</string>
+    <string name="login_intro">Sign in to access your tasks, reminders and assistant.</string>
+    <string name="email">Email address</string>
+    <string name="password">Password</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="full_name">Full name</string>
+    <string name="bio_optional">Role or note (optional)</string>
+    <string name="log_in">Log in</string>
+    <string name="create_account">Create account</string>
+    <string name="forgot_password">Forgot password\?</string>
+    <string name="reset_password">Reset password</string>
+    <string name="recover_intro">Enter the recovery code shown when you created the account.</string>
+    <string name="recovery_code">Recovery code</string>
+    <string name="recovery_title">Save your recovery code</string>
+    <string name="recovery_message">This is the only way to reset a forgotten password. It is shown once:\n\n%1$s</string>
+    <string name="recovery_saved">I have saved it</string>
+    <string name="password_rules">At least %1$d characters, with upper case, lower case and a number.</string>
+
+    <!-- Legal -->
+    <string name="accept_legal">I accept the Terms &amp; Conditions and Privacy Policy</string>
+    <string name="view_terms">Terms &amp; Conditions</string>
+    <string name="view_privacy">Privacy Policy</string>
+    <string name="error_accept_legal">Please read and accept the Terms &amp; Conditions and Privacy Policy to continue</string>
+    <string name="terms_body">TaskCatch Terms &amp; Conditions\n\n1. Local-First Processing: TaskCatch analyses notification previews strictly from apps you explicitly enable in Sources. All processing happens on your device.\n\n2. User Control: Detected items are never scheduled or saved as active commitments without your explicit approval. You can edit, approve, or reject any suggestion.\n\n3. Reminders &amp; Alarms: Scheduled reminders rely on device permissions (Notifications and Exact Alarms) and battery settings.\n\n4. Account Responsibility: Your account credentials and recovery code are stored securely using salted PBKDF2 hashes on this device. Keep your recovery code safe; lost recovery codes cannot be recovered.\n\n5. Acceptable Use: TaskCatch is a personal productivity tool. Do not rely on it as a sole life-safety or medical alert system.</string>
+    <string name="privacy_body">TaskCatch Privacy Policy\n\n1. Zero External Uploads: TaskCatch has no internet permission and never uploads your messages, notifications, tasks, or personal profile to external servers.\n\n2. Selective Notification Access: Only notification previews from apps you tick in Sources are inspected in memory. TaskCatch never reads private app databases or hidden notification contents.\n\n3. Automatic Filtering: One-time passwords (OTPs), banking/UPI transaction alerts, greetings, reactions, and duplicate messages are ignored.\n\n4. Account Isolation: Each user account maintains separate tasks, categories, watched sources, preferences, and notification history.\n\n5. Data Deletion: You can log out or permanently delete your account and all associated local data at any time from Profile or Settings.</string>
+
+    <!-- Errors & validation -->
+    <string name="error_name">Enter your name</string>
+    <string name="error_email">Enter a valid email address</string>
+    <string name="error_password_weak">Password is too weak</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_duplicate">An account with this email already exists</string>
+    <string name="error_no_account">No account found for this email</string>
+    <string name="error_wrong_password">Incorrect password</string>
+    <string name="error_wrong_code">Incorrect recovery code</string>
+    <string name="error_locked">Too many attempts. Try again later.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_title">Enter a task title</string>
+    <string name="error_past">Choose a time in the future</string>
+    <string name="error_category">Enter a unique category name</string>
+
+    <!-- Navigation & Profile -->
+    <string name="greeting">Good to see you, %1$s</string>
+    <string name="sources">Sources</string>
+    <string name="categories">Categories</string>
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="change_password">Change password</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="password_updated">Password updated successfully</string>
+    <string name="menu">Menu</string>
+
+    <!-- Dashboard Sections -->
+    <string name="section_today">Today</string>
+    <string name="section_upcoming">Upcoming</string>
+    <string name="section_overdue">Overdue</string>
+    <string name="section_needs_review">Needs Review</string>
+    <string name="section_captured">Captured</string>
+    <string name="section_followups">Follow-ups</string>
+    <string name="section_forgotten">Forgotten</string>
+    <string name="section_completed">Completed</string>
+
+    <string name="empty_today">Clear skies for today! Nothing due right now.</string>
+    <string name="empty_upcoming">No upcoming tasks scheduled.</string>
+    <string name="empty_overdue">All caught up — zero overdue tasks.</string>
+    <string name="empty_needs_review">Nothing waiting for review.</string>
+    <string name="empty_captured">No captured commitments from notifications yet.</string>
+    <string name="empty_followups">No pending follow-ups.</string>
+    <string name="empty_forgotten">No forgotten tasks detected.</string>
+    <string name="empty_done">No completed tasks yet.</string>
+
+    <string name="warning_access">Tap to allow notification access so tasks can be detected.</string>
+    <string name="warning_sources">Tap to choose which apps to watch.</string>
+    <string name="warning_reminders">Reminders are blocked. Tap to allow them.</string>
+    <string name="add_task">New Task</string>
+    <string name="open_assistant">Assistant</string>
+    <string name="cancel">Cancel</string>
+    <string name="analysing">Analysing…</string>
+    <string name="already_captured">Could not create a task from that</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="complete_action">Complete</string>
+    <string name="reschedule_action">Reschedule</string>
+    <string name="snooze_action">Snooze</string>
+    <string name="dismiss_action">Dismiss</string>
+    <string name="search_tasks_hint">Search tasks, people, messages…</string>
+    <string name="filter_all">All Filters</string>
+    <string name="sort_label">Sort</string>
+
+    <!-- Task Editor & Smart Features -->
+    <string name="task">Task Details</string>
+    <string name="title">Title</string>
+    <string name="original_message">Original message</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="priority">Priority</string>
+    <string name="priority_manual_toggle">Manual priority override</string>
+    <string name="priority_reset_auto">Reset to dynamic priority</string>
+    <string name="due">Date &amp; Time</string>
+    <string name="pick_date">Pick date</string>
+    <string name="pick_time">Pick time</string>
+    <string name="clear_date">Clear date</string>
+    <string name="no_date">No date</string>
+    <string name="reminder">Advance Reminders</string>
+    <string name="advance_reminders">Extra advance reminders</string>
+    <string name="advance_on_day">On the day (9:00 AM)</string>
+    <string name="advance_1_day">1 day before</string>
+    <string name="advance_2_days">2 days before</string>
+    <string name="advance_3_days">3 days before</string>
+    <string name="advance_daily_until">Daily until due date</string>
+    <string name="advance_custom">Custom minutes before…</string>
+    <string name="recurrence">Recurrence</string>
+    <string name="recurrence_interval_hint">Every N days/weeks/months</string>
+    <string name="recurrence_pause">Pause recurrence</string>
+    <string name="recurrence_stop">Stop recurrence</string>
+    <string name="suggested_times_label">Suggested times (tap to confirm)</string>
+    <string name="time_unconfirmed_banner">Time not confirmed yet — choose a suggested or custom time before scheduling.</string>
+    <string name="collision_warning_title">Schedule Conflict Detected</string>
+    <string name="collision_keep">Keep Schedule</string>
+    <string name="collision_use_slot">Move to %1$s</string>
+    <string name="save">Save changes</string>
+    <string name="approve_schedule">Approve and schedule</string>
+    <string name="mark_done">Mark completed</string>
+    <string name="delete">Delete</string>
+    <string name="add_to_calendar">Add to Google Calendar</string>
+    <string name="no_calendar_app">No calendar app found</string>
+    <string name="saved_no_date">Saved without a date, so no reminder is set</string>
+    <string name="saved_needs_time">Saved to Needs Review until a time is confirmed</string>
+    <string name="manual">Added by you</string>
+    <string name="due_at">Due %1$s</string>
+
+    <!-- Notifications & Channels -->
+    <string name="action_done">Done</string>
+    <string name="action_mark_completed">Mark Completed</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_open_task">Open Task</string>
+    <string name="action_review_edit">Review &amp; Pick Time</string>
+    <string name="action_edit">Edit</string>
+    <string name="notif_detected_title">New Task: %1$s</string>
+    <string name="time_needs_confirmation">Confirm time</string>
+    <string name="suggested_times_prefix">Suggested:</string>
+    <string name="channel_reminders">Scheduled Task Reminders</string>
+    <string name="channel_approvals">Task Approval Requests</string>
+
+    <!-- Sources & Categories -->
+    <string name="choose_sources">Only notifications from ticked apps are read. Everything stays on this phone.</string>
+    <string name="search">Search</string>
+    <string name="category_hint">Tap to edit. Keywords (comma separated) help TaskCatch pick a category.</string>
+    <string name="add_category">Add category</string>
+    <string name="category_name">Name</string>
+    <string name="keywords_hint">Keywords, comma separated</string>
+
+    <!-- Settings & Sounds -->
+    <string name="access_on">Notification access: on</string>
+    <string name="access_off">Notification access: off</string>
+    <string name="open_notification_access">Open notification access</string>
+    <string name="restricted_help">If Android says this is a restricted setting: open App info for TaskCatch, tap the three-dot menu, choose Allow restricted settings, then try again.</string>
+    <string name="notify_on">Reminders: allowed</string>
+    <string name="notify_off">Reminders: blocked</string>
+    <string name="allow_reminders">Allow reminder notifications</string>
+    <string name="exact_on">Exact timing: allowed</string>
+    <string name="exact_off">Exact timing: off (reminders may be late)</string>
+    <string name="allow_exact">Allow exact alarms</string>
+    <string name="calendar_sync">Add approved tasks to this calendar</string>
+    <string name="calendar_off">Off</string>
+    <string name="allow_calendar">Allow calendar access</string>
+    <string name="default_reminder">Default reminder lead time</string>
+    <string name="week_end_label">End of week convention</string>
+    <string name="approval_sound_label">Approval request sound</string>
+    <string name="reminder_sound_label">Scheduled reminder sound</string>
+    <string name="preview_sound">Preview</string>
+    <string name="mute_approval">Mute approval notifications</string>
+    <string name="mute_reminder">Mute reminder notifications</string>
+    <string name="enable_vibration">Enable notification vibration</string>
+    <string name="sound_silenced">Phone is in Silent mode; raise notification volume to hear preview.</string>
+    <string name="log_out">Log out</string>
+    <string name="delete_account">Delete account</string>
+    <string name="delete_confirm">Delete your account and every task stored on this phone\?</string>
+    <string name="at_due">At due time</string>
+
+    <!-- Chatbot -->
+    <string name="chatbot_title">TaskCatch Assistant</string>
+    <string name="chatbot_subtitle">Private, offline assistant connected to your tasks</string>
+    <string name="chatbot_hint">Ask about tasks, paste a message, or say "complete …"</string>
+    <string name="chatbot_send">Send</string>
+
+    <string-array name="priorities">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Critical</item>
+    </string-array>
+    <string-array name="recurrence_rules">
+        <item>Does not repeat</item>
+        <item>Daily</item>
+        <item>Weekdays (Mon–Fri)</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+        <item>Custom (Every N days)</item>
+    </string-array>
+    <string-array name="week_end_choices">
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <plurals name="minutes_before"><item quantity="one">%d minute before</item><item quantity="other">%d minutes before</item></plurals>
+    <plurals name="hours_before"><item quantity="one">%d hour before</item><item quantity="other">%d hours before</item></plurals>
+    <plurals name="days_before"><item quantity="one">%d day before</item><item quantity="other">%d days before</item></plurals>
+</resources>

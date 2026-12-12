@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingLeft="24dp"
+            android:paddingTop="38dp"
+            android:paddingRight="24dp"
+            android:paddingBottom="32dp">
+            <ImageView
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:contentDescription="@string/app_name"
+                android:src="@drawable/ic_logo"
+                android:tint="@color/on_primary" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/app_name"
+                android:textColor="@color/on_primary"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/tagline"
+                android:textColor="#E0E7FF"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/page"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical">
+            <TextView
+                style="@style/Heading"
+                android:text="@string/log_in"
+                android:textSize="22sp" />
+            <TextView
+                style="@style/Label"
+                android:layout_marginTop="0dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/login_intro" />
+            <EditText
+                android:id="@+id/email"
+                style="@style/Field"
+                android:layout_marginBottom="10dp"
+                android:hint="@string/email"
+                android:inputType="textEmailAddress" />
+            <EditText
+                android:id="@+id/password"
+                style="@style/Field"
+                android:layout_marginBottom="6dp"
+                android:hint="@string/password"
+                android:inputType="textPassword" />
+            <Button
+                android:id="@+id/submit"
+                style="@style/Primary"
+                android:text="@string/log_in" />
+            <Button
+                android:id="@+id/register"
+                style="@style/Secondary"
+                android:text="@string/create_account" />
+            <Button
+                android:id="@+id/forgot"
+                style="@style/Secondary"
+                android:text="@string/forgot_password" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Exact reminders: granted automatically on Android 13+, user-controlled on Android 12. -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+    <!-- No INTERNET permission: messages cannot leave the phone through this app. -->
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".TaskCatchApp"
+        android:allowBackup="false"
+        android:icon="@drawable/ic_logo"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.TaskCatch">
+
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.MainActivity" android:exported="true" android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.LoginActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.RegisterActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.RecoverActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.TaskEditActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.SourcesActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.CategoriesActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.SettingsActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.ProfileActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.LegalActivity" />
+        <activity android:configChanges="orientation|screenSize|keyboardHidden" android:name=".ui.ChatActivity" />
+
+        <service
+            android:name=".service.CaptureListenerService"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <receiver android:name=".reminder.ApprovalReceiver" android:exported="false" />
+        <receiver android:name=".reminder.ReminderReceiver" android:exported="false" />
+        <receiver android:name=".reminder.BootReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:orientation="vertical"
+            android:padding="22dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/create_account"
+                android:textColor="@color/on_primary"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/tagline"
+                android:textColor="#E0E7FF"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/page"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical">
+            <EditText
+                android:id="@+id/name"
+                style="@style/Field"
+                android:layout_marginBottom="10dp"
+                android:hint="@string/full_name"
+                android:inputType="textPersonName|textCapWords" />
+            <EditText
+                android:id="@+id/email"
+                style="@style/Field"
+                android:layout_marginBottom="10dp"
+                android:hint="@string/email"
+                android:inputType="textEmailAddress" />
+            <EditText
+                android:id="@+id/password"
+                style="@style/Field"
+                android:layout_marginBottom="10dp"
+                android:hint="@string/password"
+                android:inputType="textPassword" />
+            <EditText
+                android:id="@+id/confirm"
+                style="@style/Field"
+                android:hint="@string/confirm_password"
+                android:inputType="textPassword" />
+            <TextView
+                android:id="@+id/rules"
+                style="@style/Label" />
+
+            <CheckBox
+                android:id="@+id/accept_legal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/accept_legal"
+                android:textColor="@color/on_surface"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/view_terms"
+                    style="@style/Secondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:text="@string/view_terms"
+                    android:textSize="12sp" />
+                <Button
+                    android:id="@+id/view_privacy"
+                    style="@style/Secondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_weight="1"
+                    android:text="@string/view_privacy"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/submit"
+                style="@style/Primary"
+                android:text="@string/create_account" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

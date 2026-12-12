@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskCatch</string>
+    <string name="tagline">ಪ್ರತಿ ಕೆಲಸವನ್ನು ಸುಲಭವಾಗಿ ಸೆರೆಹಿಡಿಯಿರಿ</string>
+    <string name="login_intro">ನಿಮ್ಮ ಕಾರ್ಯಗಳು ಮತ್ತು ಜ್ಞಾಪನೆಗಳನ್ನು ಪ್ರವೇಶಿಸಲು ಸೈನ್ ಇನ್ ಮಾಡಿ.</string>
+    <string name="email">ಇಮೇಲ್ ವಿಳಾಸ</string>
+    <string name="password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="current_password">ಪ್ರಸ್ತುತ ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="new_password">ಹೊಸ ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="confirm_password">ಪಾಸ್‌ವರ್ಡ್ ಖಚಿತಪಡಿಸಿ</string>
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="bio_optional">ಟಿಪ್ಪಣಿ (ಐಚ್ಛಿಕ)</string>
+    <string name="log_in">ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="create_account">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="forgot_password">ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರುವಿರಾ?</string>
+    <string name="reset_password">ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="settings">ಸೇಟಿಂಗ್ಸ್</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="section_today">ಇಂದು</string>
+    <string name="section_upcoming">ಮುಂಬರುವ</string>
+    <string name="section_overdue">ಮೀರಿದ ದಿನಾಂಕ</string>
+    <string name="section_needs_review">ಪರಿಶೀಲನೆ ಬೇಕು</string>
+    <string name="section_captured">ಸೆರೆಹಿಡಿಯಲಾಗಿದೆ</string>
+    <string name="section_followups">ಫಾಲೋ-ಅಪ್</string>
+    <string name="section_forgotten">ಮರೆತುಹೋದವು</string>
+    <string name="section_completed">ಪೂರ್ಣಗೊಂಡಿದೆ</string>
+    <string name="save">ಉಳಿಸು</string>
+    <string name="approve">ಅನುಮೋದಿಸು</string>
+    <string name="reject">ತಿರಸ್ಕರಿಸು</string>
+    <string name="complete_action">ಪೂರ್ಣಗೊಂಡಿದೆ</string>
+    <string name="reschedule_action">ಮರುನಿಗದಿಪಡಿಸಿ</string>
+    <string name="snooze_action">ಸ್ನೂಜ್</string>
+    <string name="dismiss_action">ವಜಾಗೊಳಿಸಿ</string>
+    <string name="chatbot_title">TaskCatch ಸಹಾಯಕ</string>
+    <string name="chatbot_subtitle">ನಿಮ್ಮ ಕಾರ್ಯಗಳೊಂದಿಗೆ ಸಂಪರ್ಕಗೊಂಡಿರುವ ಸಹಾಯಕ</string>
+    <string name="chatbot_hint">ಕಾರ್ಯಗಳ ಬಗ್ಗೆ ಕೇಳಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ...</string>
+    <string name="chatbot_send">ಕಳುಹಿಸು</string>
+</resources>

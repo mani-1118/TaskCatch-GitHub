@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page">18dp</dimen>
+    <dimen name="gap">10dp</dimen>
+    <dimen name="corner">16dp</dimen>
+</resources>
